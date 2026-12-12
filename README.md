@@ -39,7 +39,7 @@ No executable, no DLL: just a readable PowerShell script and two `.bat` files.
 
 ## Screenshots
 
-**In game** – full 21:9 picture, the HUD sits at the real screen edges:
+**In game** – the picture fills the whole 21:9 screen (the HUD stays in the central 16:9 area, see [Known limitations](#known-limitations)):
 
 ![In game – level complete](docs/images/ingame-1.webp)
 
@@ -102,7 +102,9 @@ To get rid of it for good:
 
 It will not show up again.
 
-> The code is short and fully readable – feel free to open `SpyroUltrawide_Launcher.ps1` in Notepad before running it.
+> 🛡️ **A general safety tip**: never run a `.bat` or `.ps1` file that you don't know and don't understand. These files can do anything on your PC.
+>
+> Here everything is open source: you can read `SpyroUltrawide_Launcher.ps1` (open it in Notepad) and the two `.bat` files before running them. If you're not comfortable reading code, you can paste them into an AI assistant (ChatGPT, Claude…) and ask it to check what they do and whether anything looks suspicious.
 
 ---
 
@@ -131,7 +133,7 @@ Double-click **`Spyro_Ultrawide.bat`** to open the settings window:
 ## How to check that it works
 
 - **Main menu**: diamond / diagonal shapes on the left and right instead of black bars (see the screenshot above).
-- **In game**: the picture fills the whole screen and the gem / egg / lives counters sit near the real screen edges.
+- **In game**: the 3D picture fills the whole screen, with no black bars on the sides.
 - **Pause menu**: the game world is visible on the sides.
 - **Log**: open `SpyroUltrawide.log`; you should see `BB1 applied`, `BB2 applied` and `FOV applied`.
 
@@ -176,6 +178,7 @@ Everything is commented in `SpyroUltrawide_Launcher.ps1`. Full technical notes (
 ## Known limitations
 
 - **Menus** (title screen, pause) are still drawn in 16:9: the game or the menu background shows on the sides. Extending them would require editing the game's `.pak` files.
+- The in-game **HUD** (gems, eggs, lives) stays in the central 16:9 area, not in the real screen corners.
 - **Video cutscenes** stay 16:9.
 - A **game update** may change the code: the script will then find nothing and modify nothing (it says so in the log).
 - **Steam version only** (not tested on Battle.net).

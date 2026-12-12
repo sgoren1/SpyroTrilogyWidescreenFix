@@ -39,7 +39,7 @@ Aucun exécutable, aucune DLL : juste un script PowerShell lisible et deux fichi
 
 ## Captures d'écran
 
-**En jeu** – image complète en 21:9, l'interface (gemmes, œufs, vies) est au vrai bord de l'écran :
+**En jeu** – l'image remplit tout l'écran 21:9 (le HUD reste dans la zone 16:9 du centre, voir [Limites connues](#limites-connues)) :
 
 ![En jeu – niveau terminé](docs/images/ingame-1.webp)
 
@@ -102,7 +102,9 @@ Pour ne plus jamais le voir :
 
 Il ne réapparaîtra plus.
 
-> Le code est court et entièrement lisible : n'hésitez pas à ouvrir `SpyroUltrawide_Launcher.ps1` dans le Bloc-notes avant de le lancer.
+> 🛡️ **Conseil de sécurité général** : ne lancez jamais un fichier `.bat` ou `.ps1` que vous ne connaissez pas et ne comprenez pas. Ces fichiers peuvent tout faire sur votre PC.
+>
+> Ici, tout est open source : vous pouvez lire `SpyroUltrawide_Launcher.ps1` (ouvrez-le dans le Bloc-notes) et les deux fichiers `.bat` avant de les lancer. Si vous n'êtes pas à l'aise avec le code, vous pouvez les coller dans un assistant IA (ChatGPT, Claude…) et lui demander de vérifier ce qu'ils font et si quelque chose semble suspect.
 
 ---
 
@@ -131,7 +133,7 @@ Double-cliquez sur **`Spyro_Ultrawide.bat`** pour ouvrir l'utilitaire Spyro Ultr
 ## Comment vérifier que ça marche
 
 - **Menu principal** : des formes de losange / diagonales à gauche et à droite au lieu de bandes noires (voir capture plus haut).
-- **En jeu** : l'image remplit tout l'écran et les compteurs gemmes / œufs / vies sont près des vrais bords de l'écran.
+- **En jeu** : l'image 3D remplit tout l'écran, sans bandes noires sur les côtés.
 - **Menu pause** : le décor du jeu est visible sur les côtés.
 - **Journal** : ouvrez `SpyroUltrawide.log`, vous devez voir `BB1 applied`, `BB2 applied` et `FOV applied`.
 
@@ -176,6 +178,7 @@ Tout est commenté dans `SpyroUltrawide_Launcher.ps1`. Les notes techniques comp
 ## Limites connues
 
 - Les **menus** (écran titre, pause) restent dessinés en 16:9 : le jeu ou le fond du menu apparaît sur les côtés. Les étendre demanderait de modifier les fichiers `.pak` du jeu.
+- Le **HUD** en jeu (gemmes, œufs, vies) reste dans la zone 16:9 du centre, pas dans les vrais coins de l'écran.
 - Les **cinématiques vidéo** restent en 16:9.
 - Une **mise à jour du jeu** peut changer le code : le script ne trouvera alors rien et ne modifiera rien (il l'indique dans le journal).
 - **Version Steam uniquement** (pas testé sur Battle.net).
