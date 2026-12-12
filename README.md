@@ -4,7 +4,7 @@
 
 > **Why this exists**
 > I originally made this just for myself. I wasn't comfortable running the `.exe` fixes flagged on Nexus Mods, or launching tools like that without being able to check what they do. So I built this with Claude: a simple PowerShell script you can open and read before running it. It works for me, so I'm sharing it in case it helps someone else.
-> Yes, it's vibe-coded, and I'm fine with that – I just wanted a simple, transparent fix. That's it.
+> Yes, it's vibe-coded, and I'm fine with that. I just wanted a simple, transparent fix. That's it.
 
 Ultrawide fix for **Spyro Reignited Trilogy (Steam, Windows)**:
 
