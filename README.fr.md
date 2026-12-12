@@ -55,9 +55,7 @@ Aucun exécutable, aucune DLL : juste un script PowerShell lisible et deux fichi
 
 ### 1. Télécharger
 
-Cliquez sur **Code → Download ZIP** en haut de cette page (ou prenez la dernière release s'il y en a une).
-
-> 💡 Astuce : avant d'extraire, clic droit sur le ZIP → **Propriétés** → cochez **Débloquer** → OK. Tous les fichiers extraits seront débloqués d'un coup et vous éviterez l'avertissement de sécurité ci-dessous.
+Allez sur la [**dernière release**](https://github.com/sgoren1/SpyroTrilogyWidescreenFix/releases/latest) et téléchargez **`SpyroUltrawide-v3.zip`**.
 
 ### 2. Mettre les fichiers dans un dossier permanent
 
@@ -98,7 +96,7 @@ Pour ne plus jamais le voir :
 1. **Décochez** « Toujours demander avant d'ouvrir ce fichier ».
 2. Cliquez sur **Exécuter**.
 
-Il ne réapparaîtra plus. Vous pouvez aussi l'éviter complètement en débloquant les fichiers avant : clic droit sur chaque fichier → **Propriétés** → cochez **Débloquer** → OK (ou débloquez le ZIP avant de l'extraire, voir étape 1).
+Il ne réapparaîtra plus.
 
 > Le code est court et entièrement lisible : n'hésitez pas à ouvrir `SpyroUltrawide_Launcher.ps1` dans le Bloc-notes avant de le lancer.
 
@@ -149,7 +147,7 @@ Rien d'autre à nettoyer : aucun fichier du jeu n'a été modifié.
 | Problème | Solution |
 |---|---|
 | Les bandes noires sont toujours là | Vérifiez les options de lancement Steam (chemin entre guillemets, suivi de `%command%`), puis regardez `SpyroUltrawide.log`. |
-| Avertissement « Éditeur inconnu » à chaque fois | Décochez « Toujours demander avant d'ouvrir ce fichier », ou débloquez les fichiers (Propriétés → Débloquer). |
+| Avertissement « Éditeur inconnu » à chaque fois | Décochez « Toujours demander avant d'ouvrir ce fichier », puis cliquez sur **Exécuter** (voir [Premier lancement](#premier-lancement--avertissement-de-sécurité-windows)). |
 | Le journal dit *"Sequences not found"* / *"Unrecognized game version"* | Le jeu a été mis à jour et son code a changé. Le script ne modifie rien, par sécurité. Une mise à jour du fix est nécessaire. |
 | Le journal dit *"access to the game denied"* | Le jeu tourne en administrateur : lancez aussi `Spyro_Ultrawide.bat` en administrateur (ou arrêtez de lancer le jeu en admin). |
 | Tearing (lignes horizontales quand la caméra bouge) | Activez la V-Sync (dans le jeu ou le pilote graphique) ou G-Sync/FreeSync. L'image plus large demande plus au GPU. |
@@ -182,6 +180,7 @@ Tout est commenté dans `SpyroUltrawide_Launcher.ps1`. Les notes techniques comp
 
 ## Crédits
 
+- Réalisé avec **[Claude](https://claude.ai)** (Anthropic) : rétro-ingénierie, scripts et guide.
 - Logique du fix reprise du **script « Spyro Reignited Trilogy ultrawide & FOV » pour Flawless Widescreen** (communauté WSGF / PCGamingWiki) : BBFix1, BBFix2 et le principe du FOV.
 - Voir aussi le **Spyro Reignited Trilogy Widescreen Fix** de xan1242 (WidescreenFixesPack de ThirteenAG).
 
