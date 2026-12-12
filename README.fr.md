@@ -2,6 +2,10 @@
 
 🇬🇧 [English version](README.md)
 
+> **Pourquoi ce projet**
+> À la base, je l'ai fait juste pour moi. Je n'étais pas à l'aise avec les `.exe` signalés sur Nexus Mods, ni avec l'idée de lancer ce genre de programmes sans pouvoir vérifier ce qu'ils font. Donc je l'ai fait avec Claude : un simple script PowerShell qu'on peut ouvrir et lire avant de le lancer. Ça marche chez moi, alors je le partage si ça peut aider quelqu'un.
+> Oui, c'est vibe-codé, et ça me va très bien : je voulais juste un fix simple et transparent. C'est tout.
+
 Fix ultrawide pour **Spyro Reignited Trilogy (Steam, Windows)** :
 
 - ✅ supprime les bandes noires sur les côtés ;
