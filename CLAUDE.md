@@ -16,7 +16,7 @@ This file is the full context of the project, written at the end of the conversa
 | `SpyroUltrawide_Launcher.ps1` | Everything: patch definitions, memory search/write (C# via `Add-Type`), WinForms settings window, `-Auto` headless mode. |
 | `Spyro_Ultrawide.bat` | Opens the settings window (`powershell -STA -WindowStyle Hidden`). |
 | `Spyro_Auto.bat` | For Steam launch options `"PATH\Spyro_Auto.bat" %command%`: starts the script with `-Auto` in the background, then `start "" %*` (the game). |
-| `SpyroUltrawide.json` | Settings (created at runtime, git-ignored): `{ "Bars": true, "Fov": true, "Extra": 0 }`. `Extra` = 0..30 (% extra FOV). |
+| `SpyroUltrawide.json` | Settings (created at runtime, git-ignored): `{ "Bars": true, "Fov": true, "Extra": 30 }`. `Extra` = 0..30 (% extra FOV), default 30. |
 | `SpyroUltrawide.log` | Log (created at runtime, git-ignored). |
 
 ## Status

@@ -119,7 +119,7 @@ Double-cliquez sur **`Spyro_Ultrawide.bat`** pour ouvrir l'utilitaire Spyro Ultr
 | **Hor+ field of view** | Élargit l'image sur les côtés en gardant la vue verticale du 16:9. |
 | **Extra field of view** | Élargit encore la vue, de +0 % à +30 %. |
 
-⭐ **Recommandé : mettez le champ de vision supplémentaire à +30 %.**
+⭐ **Par défaut et recommandé : +30 % de champ de vision supplémentaire.** Dès le premier lancement, les bandes noires sont enlevées, le Hor+ est activé et le champ de vision supplémentaire est à +30 %, sans avoir à ouvrir cette fenêtre.
 
 - Les changements s'appliquent **en direct** pendant que le jeu tourne et sont enregistrés dans `SpyroUltrawide.json`.
 - Le mode automatique lancé par Steam relit ce fichier en continu : vous pouvez donc ajuster les réglages avec la fenêtre en pleine partie.

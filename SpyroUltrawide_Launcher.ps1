@@ -63,7 +63,7 @@ function Log([string]$msg) {
 }
 
 function Load-Config {
-    $c = [pscustomobject]@{ Bars = $true; Fov = $true; Extra = 0 }
+    $c = [pscustomobject]@{ Bars = $true; Fov = $true; Extra = 30 }   # defaults: bars removed, Hor+, +30 % extra FOV
     try {
         if (Test-Path $CfgFile) {
             $j = Get-Content -Raw -Path $CfgFile | ConvertFrom-Json

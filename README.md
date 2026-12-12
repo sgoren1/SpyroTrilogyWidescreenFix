@@ -119,7 +119,7 @@ Double-click **`Spyro_Ultrawide.bat`** to open the settings window:
 | **Hor+ field of view** | Widens the image on the sides while keeping the 16:9 vertical view. |
 | **Extra field of view** | Widens the view even more, from +0 % to +30 %. |
 
-⭐ **Recommended: set the extra field of view to +30 %.**
+⭐ **Default and recommended: +30 % extra field of view.** On first launch, black bars are removed, Hor+ is on and the extra field of view is +30 %, without opening this window.
 
 - Changes apply **live** while the game is running, and are saved in `SpyroUltrawide.json`.
 - The automatic mode started by Steam re-reads this file continuously, so you can tweak the settings with the window while playing.
