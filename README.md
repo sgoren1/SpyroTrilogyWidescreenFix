@@ -55,9 +55,7 @@ No executable, no DLL: just a readable PowerShell script and two `.bat` files.
 
 ### 1. Download
 
-Click **Code → Download ZIP** at the top of this page (or grab the latest release if there is one).
-
-> 💡 Tip: before extracting, right-click the ZIP → **Properties** → tick **Unblock** → OK. Every extracted file will then be unblocked at once and you will skip the security warning below.
+Go to the [**latest release**](https://github.com/sgoren1/SpyroTrilogyWidescreenFix/releases/latest) and download **`SpyroUltrawide-v3.zip`**.
 
 ### 2. Put the files in a permanent folder
 
@@ -98,7 +96,7 @@ To get rid of it for good:
 1. **Untick** "Always ask before opening this file" (*« Toujours demander avant d'ouvrir ce fichier »*).
 2. Click **Run** (*« Exécuter »*).
 
-It will not show up again. You can also avoid it entirely by unblocking the files beforehand: right-click each file → **Properties** → tick **Unblock** → OK (or unblock the ZIP before extracting, see step 1).
+It will not show up again.
 
 > The code is short and fully readable – feel free to open `SpyroUltrawide_Launcher.ps1` in Notepad before running it.
 
@@ -149,7 +147,7 @@ Nothing else to clean up: no game file was ever modified.
 | Problem | Solution |
 |---|---|
 | Black bars are still there | Check the Steam launch options (path between quotes, followed by `%command%`), then look at `SpyroUltrawide.log`. |
-| "Unknown publisher" warning every time | Untick "Always ask before opening this file", or unblock the files (Properties → Unblock). |
+| "Unknown publisher" warning every time | Untick "Always ask before opening this file", then click **Run** (see [First launch](#first-launch-windows-security-warning)). |
 | Log says *"Sequences not found"* / *"Unrecognized game version"* | The game was updated and its code changed. The script safely modifies nothing. An update of the fix is needed. |
 | Log says *"access to the game denied"* | The game runs as administrator: run `Spyro_Ultrawide.bat` as administrator too (or stop running the game as admin). |
 | Tearing (horizontal lines when the camera moves) | Enable V-Sync (in game or in the GPU driver) or G-Sync/FreeSync. The wider image is heavier on the GPU. |
@@ -182,6 +180,7 @@ Everything is commented in `SpyroUltrawide_Launcher.ps1`. Full technical notes (
 
 ## Credits
 
+- Made with **[Claude](https://claude.ai)** (Anthropic): reverse engineering, scripts and guide.
 - Fix logic taken from the **"Spyro Reignited Trilogy ultrawide & FOV" script for Flawless Widescreen** (WSGF / PCGamingWiki community): BBFix1, BBFix2 and the FOV principle.
 - See also the **Spyro Reignited Trilogy Widescreen Fix** by xan1242 (ThirteenAG's WidescreenFixesPack).
 
